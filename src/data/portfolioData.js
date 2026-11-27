@@ -1,11 +1,11 @@
 /**
- * Editable portfolio content for "Gravity Switch" — Saif Ullah Jafri.
+ * Editable portfolio content for Saif Ullah Jafri.
  * Keep descriptions editable here. Only add URLs to `links` arrays once verified.
  */
 
 export const portfolioData = {
   brand: {
-    title: 'GRAVITY SWITCH',
+    title: 'Saif Ullah Jafri',
     name: 'Saif Ullah Jafri',
     role: 'Full-Stack Developer',
     scrollHint: 'Scroll to shift gravity',

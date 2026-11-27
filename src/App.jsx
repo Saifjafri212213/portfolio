@@ -168,7 +168,7 @@ export default function App() {
           type="button"
           className="nav-brand"
           onClick={handleGoToLand}
-          aria-label="Gravity Switch — Return to top"
+          aria-label="Saif Ullah Jafri — Return to top"
         >
           <span className="nav-brand-dot" aria-hidden="true" />
           <span>{brand.title}</span>
